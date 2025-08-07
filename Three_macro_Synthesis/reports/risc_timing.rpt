@@ -1,0 +1,138 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : msrv32_top
+Version: T-2022.03-SP4
+Date   : Thu Feb 27 17:19:27 2025
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: ss0p95v125c   Library: saed32lvt_ss0p95v125c
+Wire Load Model Mode: Inactive.
+
+  Startpoint: REG2/alu_src_reg_out_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: MC/cause_out_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  REG2/alu_src_reg_out_reg/CLK (DFFX1_LVT)                0.00 #     0.00 r
+  REG2/alu_src_reg_out_reg/Q (DFFX1_LVT)                  0.11       0.11 f
+  REG2/alu_src_reg_out (msrv32_reg_block_2)               0.00       0.11 f
+  WBMUX/alu_source_reg_in (msrv32_wb_mux_sel_unit)        0.00       0.11 f
+  WBMUX/U3/Y (NBUFFX4_LVT)                                0.05 *     0.16 f
+  WBMUX/U5/Y (INVX1_LVT)                                  0.06 *     0.21 r
+  WBMUX/U55/Y (AO22X1_LVT)                                0.06 *     0.28 r
+  WBMUX/alu_2nd_src_mux_out[3] (msrv32_wb_mux_sel_unit)
+                                                          0.00       0.28 r
+  ALU/op_2_in[3] (msrv32_alu)                             0.00       0.28 r
+  ALU/U786/Y (NBUFFX4_LVT)                                0.05 *     0.33 r
+  ALU/U788/Y (INVX1_LVT)                                  0.06 *     0.39 f
+  ALU/U635/Y (NAND2X0_LVT)                                0.15 *     0.54 r
+  ALU/U836/Y (INVX2_LVT)                                  0.04 *     0.58 f
+  ALU/U637/Y (NAND2X0_LVT)                                0.12 *     0.70 r
+  ALU/U707/Y (NAND2X0_LVT)                                0.03 *     0.73 f
+  ALU/U708/SO (HADDX1_LVT)                                0.10 *     0.83 r
+  ALU/U709/Y (INVX1_LVT)                                  0.01 *     0.84 f
+  ALU/U711/Y (AND2X1_LVT)                                 0.04 *     0.88 f
+  ALU/U735/Y (NOR2X0_LVT)                                 0.06 *     0.93 r
+  ALU/U736/Y (AO21X1_LVT)                                 0.04 *     0.97 r
+  ALU/U738/Y (AO22X1_LVT)                                 0.06 *     1.03 r
+  ALU/U739/Y (INVX1_LVT)                                  0.01 *     1.04 f
+  ALU/U740/Y (AOI21X1_LVT)                                0.05 *     1.09 r
+  ALU/U741/Y (AO21X1_LVT)                                 0.04 *     1.14 r
+  ALU/U742/Y (AO222X1_LVT)                                0.10 *     1.23 r
+  ALU/U743/Y (AO222X1_LVT)                                0.10 *     1.33 r
+  ALU/U744/Y (AO222X1_LVT)                                0.10 *     1.43 r
+  ALU/U745/CO (FADDX1_LVT)                                0.07 *     1.51 r
+  ALU/U747/Y (AO22X1_LVT)                                 0.05 *     1.56 r
+  ALU/U748/Y (INVX1_LVT)                                  0.01 *     1.57 f
+  ALU/U749/Y (NOR2X0_LVT)                                 0.05 *     1.62 r
+  ALU/U750/Y (AO21X1_LVT)                                 0.04 *     1.66 r
+  ALU/U752/Y (AO22X1_LVT)                                 0.06 *     1.72 r
+  ALU/U753/Y (AO222X1_LVT)                                0.10 *     1.82 r
+  ALU/U754/CO (FADDX1_LVT)                                0.07 *     1.89 r
+  ALU/U756/Y (AO22X1_LVT)                                 0.06 *     1.95 r
+  ALU/U757/Y (INVX1_LVT)                                  0.01 *     1.96 f
+  ALU/U758/Y (NOR2X0_LVT)                                 0.05 *     2.01 r
+  ALU/U759/Y (AO21X1_LVT)                                 0.04 *     2.05 r
+  ALU/U761/Y (AO22X1_LVT)                                 0.06 *     2.11 r
+  ALU/U1389/Y (AO222X1_LVT)                               0.10 *     2.20 r
+  ALU/U1413/Y (AO222X1_LVT)                               0.10 *     2.30 r
+  ALU/U1435/Y (AO222X1_LVT)                               0.09 *     2.40 r
+  ALU/U1462/Y (AO22X1_LVT)                                0.06 *     2.45 r
+  ALU/U1499/Y (AO22X1_LVT)                                0.05 *     2.51 r
+  ALU/U1500/Y (INVX1_LVT)                                 0.01 *     2.52 f
+  ALU/U1501/Y (NOR2X0_LVT)                                0.05 *     2.57 r
+  ALU/U1502/Y (AO21X1_LVT)                                0.04 *     2.61 r
+  ALU/U1504/Y (AO22X1_LVT)                                0.06 *     2.67 r
+  ALU/U1505/Y (AO222X1_LVT)                               0.09 *     2.76 r
+  ALU/U1524/Y (AO22X1_LVT)                                0.06 *     2.81 r
+  ALU/U1549/Y (AO22X1_LVT)                                0.06 *     2.87 r
+  ALU/U1572/Y (INVX1_LVT)                                 0.01 *     2.88 f
+  ALU/U1573/Y (AOI21X1_LVT)                               0.05 *     2.93 r
+  ALU/U1574/Y (AO21X1_LVT)                                0.04 *     2.97 r
+  ALU/U1575/Y (INVX1_LVT)                                 0.01 *     2.98 f
+  ALU/U1576/Y (OA22X1_LVT)                                0.05 *     3.03 f
+  ALU/U1577/Y (AOI22X1_LVT)                               0.07 *     3.10 r
+  ALU/U1578/Y (OA22X1_LVT)                                0.05 *     3.15 r
+  ALU/U1581/Y (NAND4X0_LVT)                               0.04 *     3.19 f
+  ALU/result_out[30] (msrv32_alu)                         0.00       3.19 f
+  WBMUX/alu_result_in[30] (msrv32_wb_mux_sel_unit)        0.00       3.19 f
+  WBMUX/U59/Y (AO22X1_LVT)                                0.05 *     3.24 f
+  WBMUX/U60/Y (OR3X2_LVT)                                 0.06 *     3.30 f
+  WBMUX/wb_mux_out[30] (msrv32_wb_mux_sel_unit)           0.00       3.30 f
+  IRF/rd_in[30] (msrv32_integer_file)                     0.00       3.30 f
+  IRF/U2107/Y (AO22X1_LVT)                                0.07 *     3.37 f
+  IRF/rs_1_out[30] (msrv32_integer_file)                  0.00       3.37 f
+  BU/rs1_in[30] (msrv32_bu)                               0.00       3.37 f
+  BU/U123/Y (INVX1_LVT)                                   0.03 *     3.40 r
+  BU/U124/Y (OR2X1_LVT)                                   0.04 *     3.44 r
+  BU/U176/Y (AND4X1_LVT)                                  0.06 *     3.50 r
+  BU/U178/Y (AND4X1_LVT)                                  0.06 *     3.56 r
+  BU/U179/Y (AND4X1_LVT)                                  0.06 *     3.61 r
+  BU/U183/Y (NAND4X0_LVT)                                 0.04 *     3.66 f
+  BU/U184/Y (NOR4X1_LVT)                                  0.07 *     3.73 r
+  BU/U185/SO (HADDX1_LVT)                                 0.07 *     3.80 f
+  BU/U186/Y (OR2X1_LVT)                                   0.03 *     3.83 f
+  BU/U187/Y (NAND3X0_LVT)                                 0.04 *     3.87 r
+  BU/U188/Y (NAND3X0_LVT)                                 0.08 *     3.95 f
+  BU/branch_taken_out (msrv32_bu)                         0.00       3.95 f
+  PC/branch_taken_in (msrv32_pc)                          0.00       3.95 f
+  PC/U3/Y (AND2X1_LVT)                                    0.08 *     4.03 f
+  PC/misaligned_instr_out (msrv32_pc)                     0.00       4.03 f
+  MC/misaligned_instr_in (msrv32_machine_control)         0.00       4.03 f
+  MC/U13/Y (NOR3X0_LVT)                                   0.07 *     4.10 r
+  MC/U25/Y (NAND2X0_LVT)                                  0.03 *     4.13 f
+  MC/U28/Y (OA21X1_LVT)                                   0.05 *     4.18 f
+  MC/U29/Y (INVX1_LVT)                                    0.02 *     4.20 r
+  MC/U39/Y (OR2X1_LVT)                                    0.05 *     4.25 r
+  MC/U40/Y (INVX1_LVT)                                    0.03 *     4.28 f
+  MC/U52/Y (MUX21X1_LVT)                                  0.07 *     4.35 f
+  MC/cause_out_reg[3]/D (DFFX1_LVT)                       0.00 *     4.35 f
+  data arrival time                                                  4.35
+
+  clock clk (rise edge)                                   5.00       5.00
+  clock network delay (ideal)                             0.00       5.00
+  MC/cause_out_reg[3]/CLK (DFFX1_LVT)                     0.00       5.00 r
+  library setup time                                     -0.04       4.96
+  data required time                                                 4.96
+  --------------------------------------------------------------------------
+  data required time                                                 4.96
+  data arrival time                                                 -4.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.62
+
+
+1
